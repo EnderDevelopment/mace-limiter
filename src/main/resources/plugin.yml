@@ -1,0 +1,5 @@
+name: MaceLimit
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Limits the number of maces on the server to 3 and makes crafted maces unbreakable.
